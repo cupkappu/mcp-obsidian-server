@@ -1,4 +1,5 @@
 # Obsidian MCP Server
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 一个基于Model Context Protocol (MCP)的Obsidian Local REST API服务器，允许AI助手与你的Obsidian笔记进行交互。
 
@@ -240,7 +241,11 @@ build/              # 编译后的JavaScript文件
 
 ## 许可证
 
-MIT License
+本项目以 [MITNC-1.0（MIT + NO CLAUDE）](LICENSE) 发布 — © 2025 cupkappu。
+
+本项目为 **source-available（源代码可用）**，并非 OSI 开源或 FSF 自由软件许可：除 [LICENSE](LICENSE) 第 2 节定义的 Anthropic, PBC 及其关联方外，MIT 风格条款授予所有人使用、修改、再分发等权利。许可证标准文本来自 [the-shop/mitnc](https://github.com/the-shop/mitnc/blob/main/LICENSE)。
+
+第三方依赖保留各自的原许可证，详见 `package-lock.json` 中的许可证字段。
 
 ## 贡献
 
